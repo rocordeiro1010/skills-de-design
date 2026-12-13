@@ -1,0 +1,44 @@
+# De onde vem cada skill. O instalar.sh lê este arquivo.
+# grupo | repositório no GitHub (ou "local" = pasta skills/ deste repositório) | pasta | nome
+#
+# Para tirar uma skill, apague a linha (ou comente com #). Para pôr outra, acrescente uma linha.
+
+# ── Imagem, marca e apresentação ─────────────────────────────────────
+imagem | anthropics/skills                     | skills/canvas-design          | canvas-design
+imagem | anthropics/skills                     | skills/theme-factory          | theme-factory
+imagem | anthropics/skills                     | skills/pptx                   | pptx
+imagem | hugohe3/ppt-master                    | skills/ppt-master             | ppt-master
+imagem | zarazhangrui/frontend-slides          | .                             | frontend-slides
+imagem | nextlevelbuilder/ui-ux-pro-max-skill  | .claude/skills/brand          | brand
+imagem | nextlevelbuilder/ui-ux-pro-max-skill  | .claude/skills/design-system  | design-system
+imagem | arnabbagxd/Brand-building-skills      | skills/brand-identity         | brand-identity
+imagem | arnabbagxd/Brand-building-skills      | skills/brand-guidelines       | brand-guidelines
+
+# ── Vídeo e animação ─────────────────────────────────────────────────
+video  | local                                 | skills/principios-de-movimento | principios-de-movimento
+video  | heygen-com/hyperframes                | skills/hyperframes            | hyperframes
+video  | heygen-com/hyperframes                | skills/hyperframes-cli        | hyperframes-cli
+video  | heygen-com/hyperframes                | skills/hyperframes-registry   | hyperframes-registry
+video  | heygen-com/hyperframes                | skills/media-use              | media-use
+video  | heygen-com/hyperframes                | skills/reverse-any-video      | reverse-any-video
+video  | heygen-com/hyperframes                | .claude/skills/motion-doctrine | motion-doctrine
+video  | heygen-com/hyperframes                | .claude/skills/cut-the-curve  | cut-the-curve
+video  | heygen-com/hyperframes                | .claude/skills/seam-craft     | seam-craft
+video  | greensock/gsap-skills                 | skills/gsap-core              | gsap-core
+video  | greensock/gsap-skills                 | skills/gsap-timeline          | gsap-timeline
+video  | greensock/gsap-skills                 | skills/gsap-plugins           | gsap-plugins
+video  | greensock/gsap-skills                 | skills/gsap-performance       | gsap-performance
+video  | remotion-dev/skills                   | skills/remotion-best-practices | remotion-best-practices
+video  | remotion-dev/skills                   | skills/remotion-create        | remotion-create
+video  | remotion-dev/skills                   | skills/remotion-markup        | remotion-markup
+video  | remotion-dev/skills                   | skills/remotion-captions      | remotion-captions
+video  | remotion-dev/skills                   | skills/remotion-elements      | remotion-elements
+video  | remotion-dev/skills                   | skills/remotion-interactivity | remotion-interactivity
+video  | remotion-dev/skills                   | skills/remotion-maps          | remotion-maps
+video  | remotion-dev/skills                   | skills/remotion-multimedia    | remotion-multimedia
+video  | remotion-dev/skills                   | skills/remotion-render        | remotion-render
+video  | remotion-dev/skills                   | skills/remotion-studio        | remotion-studio
+video  | remotion-dev/skills                   | skills/remotion-docs          | remotion-docs
+video  | remotion-dev/skills                   | skills/remotion-saas          | remotion-saas
+video  | remotion-dev/skills                   | skills/remotion-upgrade       | remotion-upgrade
+video  | remotion-dev/skills                   | skills/remotion-license       | remotion-license
