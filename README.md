@@ -24,8 +24,8 @@ Se faltar algum desses, o instalador avisa no fim.
 ## Instalar
 
 ```bash
-git clone https://github.com/rocordeiro1010/skills-de-design.git
-cd skills-de-design
+git clone https://github.com/rocordeiro1010/skills.rod.git
+cd skills.rod
 ./instalar.sh
 ```
 
