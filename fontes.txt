@@ -1,44 +1,48 @@
-# De onde vem cada skill. O instalar.sh lê este arquivo.
-# grupo | repositório no GitHub (ou "local" = pasta skills/ deste repositório) | pasta | nome
+# De onde vem cada skill. O instalar.sh e o manutencao/atualizar_copias.py leem este arquivo.
+# grupo | repositório do autor ("local" = feita aqui) | pasta no repositório | nome | fica
 #
-# Para tirar uma skill, apague a linha (ou comente com #). Para pôr outra, acrescente uma linha.
+#   fica = aqui   a cópia está em skills/ deste repositório (licença do autor vai junto)
+#   fica = fonte  não pode ser hospedada (sem licença que permita); o instalador baixa do autor
+#
+# Para tirar uma skill, apague a linha. Para pôr outra, acrescente uma linha e rode
+# python3 manutencao/atualizar_copias.py
 
 # ── Imagem, marca e apresentação ─────────────────────────────────────
-imagem | anthropics/skills                     | skills/canvas-design          | canvas-design
-imagem | anthropics/skills                     | skills/theme-factory          | theme-factory
-imagem | anthropics/skills                     | skills/pptx                   | pptx
-imagem | hugohe3/ppt-master                    | skills/ppt-master             | ppt-master
-imagem | zarazhangrui/frontend-slides          | .                             | frontend-slides
-imagem | nextlevelbuilder/ui-ux-pro-max-skill  | .claude/skills/brand          | brand
-imagem | nextlevelbuilder/ui-ux-pro-max-skill  | .claude/skills/design-system  | design-system
-imagem | arnabbagxd/Brand-building-skills      | skills/brand-identity         | brand-identity
-imagem | arnabbagxd/Brand-building-skills      | skills/brand-guidelines       | brand-guidelines
+imagem | anthropics/skills                    | skills/canvas-design           | canvas-design           | aqui
+imagem | anthropics/skills                    | skills/theme-factory           | theme-factory           | aqui
+imagem | anthropics/skills                    | skills/pptx                    | pptx                    | aqui
+imagem | hugohe3/ppt-master                   | skills/ppt-master              | ppt-master              | aqui
+imagem | zarazhangrui/frontend-slides         | .                              | frontend-slides         | aqui
+imagem | nextlevelbuilder/ui-ux-pro-max-skill | .claude/skills/brand           | brand                   | aqui
+imagem | nextlevelbuilder/ui-ux-pro-max-skill | .claude/skills/design-system   | design-system           | aqui
+imagem | arnabbagxd/Brand-building-skills     | skills/brand-identity          | brand-identity          | aqui
+imagem | arnabbagxd/Brand-building-skills     | skills/brand-guidelines        | brand-guidelines        | aqui
 
 # ── Vídeo e animação ─────────────────────────────────────────────────
-video  | local                                 | skills/principios-de-movimento | principios-de-movimento
-video  | heygen-com/hyperframes                | skills/hyperframes            | hyperframes
-video  | heygen-com/hyperframes                | skills/hyperframes-cli        | hyperframes-cli
-video  | heygen-com/hyperframes                | skills/hyperframes-registry   | hyperframes-registry
-video  | heygen-com/hyperframes                | skills/media-use              | media-use
-video  | heygen-com/hyperframes                | skills/reverse-any-video      | reverse-any-video
-video  | heygen-com/hyperframes                | .claude/skills/motion-doctrine | motion-doctrine
-video  | heygen-com/hyperframes                | .claude/skills/cut-the-curve  | cut-the-curve
-video  | heygen-com/hyperframes                | .claude/skills/seam-craft     | seam-craft
-video  | greensock/gsap-skills                 | skills/gsap-core              | gsap-core
-video  | greensock/gsap-skills                 | skills/gsap-timeline          | gsap-timeline
-video  | greensock/gsap-skills                 | skills/gsap-plugins           | gsap-plugins
-video  | greensock/gsap-skills                 | skills/gsap-performance       | gsap-performance
-video  | remotion-dev/skills                   | skills/remotion-best-practices | remotion-best-practices
-video  | remotion-dev/skills                   | skills/remotion-create        | remotion-create
-video  | remotion-dev/skills                   | skills/remotion-markup        | remotion-markup
-video  | remotion-dev/skills                   | skills/remotion-captions      | remotion-captions
-video  | remotion-dev/skills                   | skills/remotion-elements      | remotion-elements
-video  | remotion-dev/skills                   | skills/remotion-interactivity | remotion-interactivity
-video  | remotion-dev/skills                   | skills/remotion-maps          | remotion-maps
-video  | remotion-dev/skills                   | skills/remotion-multimedia    | remotion-multimedia
-video  | remotion-dev/skills                   | skills/remotion-render        | remotion-render
-video  | remotion-dev/skills                   | skills/remotion-studio        | remotion-studio
-video  | remotion-dev/skills                   | skills/remotion-docs          | remotion-docs
-video  | remotion-dev/skills                   | skills/remotion-saas          | remotion-saas
-video  | remotion-dev/skills                   | skills/remotion-upgrade       | remotion-upgrade
-video  | remotion-dev/skills                   | skills/remotion-license       | remotion-license
+video  | local                                | skills/principios-de-movimento | principios-de-movimento | aqui
+video  | heygen-com/hyperframes               | skills/hyperframes             | hyperframes             | aqui
+video  | heygen-com/hyperframes               | skills/hyperframes-cli         | hyperframes-cli         | aqui
+video  | heygen-com/hyperframes               | skills/hyperframes-registry    | hyperframes-registry    | aqui
+video  | heygen-com/hyperframes               | skills/media-use               | media-use               | aqui
+video  | heygen-com/hyperframes               | skills/reverse-any-video       | reverse-any-video       | aqui
+video  | heygen-com/hyperframes               | .claude/skills/motion-doctrine | motion-doctrine         | aqui
+video  | heygen-com/hyperframes               | .claude/skills/cut-the-curve   | cut-the-curve           | aqui
+video  | heygen-com/hyperframes               | .claude/skills/seam-craft      | seam-craft              | aqui
+video  | greensock/gsap-skills                | skills/gsap-core               | gsap-core               | aqui
+video  | greensock/gsap-skills                | skills/gsap-timeline           | gsap-timeline           | aqui
+video  | greensock/gsap-skills                | skills/gsap-plugins            | gsap-plugins            | aqui
+video  | greensock/gsap-skills                | skills/gsap-performance        | gsap-performance        | aqui
+video  | remotion-dev/skills                  | skills/remotion-best-practices | remotion-best-practices | fonte
+video  | remotion-dev/skills                  | skills/remotion-create         | remotion-create         | fonte
+video  | remotion-dev/skills                  | skills/remotion-markup         | remotion-markup         | fonte
+video  | remotion-dev/skills                  | skills/remotion-captions       | remotion-captions       | fonte
+video  | remotion-dev/skills                  | skills/remotion-elements       | remotion-elements       | fonte
+video  | remotion-dev/skills                  | skills/remotion-interactivity  | remotion-interactivity  | fonte
+video  | remotion-dev/skills                  | skills/remotion-maps           | remotion-maps           | fonte
+video  | remotion-dev/skills                  | skills/remotion-multimedia     | remotion-multimedia     | fonte
+video  | remotion-dev/skills                  | skills/remotion-render         | remotion-render         | fonte
+video  | remotion-dev/skills                  | skills/remotion-studio         | remotion-studio         | fonte
+video  | remotion-dev/skills                  | skills/remotion-docs           | remotion-docs           | fonte
+video  | remotion-dev/skills                  | skills/remotion-saas           | remotion-saas           | fonte
+video  | remotion-dev/skills                  | skills/remotion-upgrade        | remotion-upgrade        | fonte
+video  | remotion-dev/skills                  | skills/remotion-license        | remotion-license        | fonte

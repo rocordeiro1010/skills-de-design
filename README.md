@@ -3,9 +3,11 @@
 36 skills para criar imagem, marca, apresentação, vídeo e animação com o
 Claude Code. São as que eu uso no dia a dia, e um comando instala todas.
 
-As skills não ficam guardadas aqui. O instalador baixa cada uma do repositório
-de quem a criou, então você recebe sempre a versão mais nova e o crédito fica
-com o autor. A única que é minha é a `principios-de-movimento`.
+22 delas vêm dentro deste repositório, na pasta [`skills/`](skills), cada uma
+com a licença do autor. As 14 do Remotion são baixadas do repositório oficial
+na hora de instalar, porque a licença delas não permite hospedar cópia. A única
+skill que é minha é a `principios-de-movimento`; as outras têm crédito ao autor
+na tabela abaixo.
 
 ## Antes de começar
 
@@ -27,20 +29,27 @@ cd skills-de-design
 ./instalar.sh
 ```
 
-Leva cerca de um minuto e ocupa uns 100 MB, quase tudo do `ppt-master`.
+Leva alguns segundos e ocupa uns 100 MB, quase tudo do `ppt-master`.
 Depois, feche e abra o Claude Code.
 
-Para instalar só uma parte:
+Outras opções:
 
 ```bash
-./instalar.sh imagem   # imagem, marca e apresentação
-./instalar.sh video    # vídeo e animação
-./instalar.sh lista    # mostra o que vem, sem instalar nada
+./instalar.sh imagem      # só imagem, marca e apresentação
+./instalar.sh video       # só vídeo e animação
+./instalar.sh lista       # mostra o que vem, sem instalar nada
+./instalar.sh --da-fonte  # baixa tudo direto dos autores, na versão mais nova de hoje
 ```
 
-**Atualizar:** rode `./instalar.sh` de novo. Se você já tinha uma skill com o
-mesmo nome, ela vai para `~/.claude/skills-backup/` antes de ser trocada. O
-instalador não apaga nada.
+**Sem terminal:** clique em **Code → Download ZIP** aqui no GitHub, descompacte
+e copie as pastas de dentro de `skills/` para `~/.claude/skills/` (no Mac, a
+pasta começa com ponto e fica oculta: no Finder, aperte `Cmd + Shift + .` para
+ver). Assim vêm as 22 hospedadas. O Remotion fica de fora; para ele, rode
+`npx skills add remotion-dev/skills` ou use o instalador.
+
+**Atualizar:** baixe de novo (`git pull`) e rode `./instalar.sh`. Se você já
+tinha uma skill com o mesmo nome, ela vai para `~/.claude/skills-backup/`
+antes de ser trocada. O instalador não apaga nada.
 
 **Tirar uma skill:** apague a pasta dela em `~/.claude/skills/`.
 
@@ -87,7 +96,7 @@ a skill. Para chamar uma específica, digite `/` e o nome, por exemplo
 | `cut-the-curve` | Catálogo de transições casadas pela velocidade (zoom-through, rack focus, texto em cascata) | HeyGen | Apache 2.0 |
 | `seam-craft` | Evita flash branco e falhas nos cortes entre cenas na hora do render | HeyGen | Apache 2.0 |
 | `gsap-core`, `gsap-timeline`, `gsap-plugins`, `gsap-performance` | Animação com GSAP (skills oficiais) | GreenSock | MIT |
-| `remotion-*` (14 skills) | Vídeo em React com Remotion: criar, legendas, mapas, render, Studio e mais | Remotion | sem licença no repositório (veja abaixo) |
+| `remotion-*` (14 skills) | Vídeo em React com Remotion: criar, legendas, mapas, render, Studio e mais | Remotion | baixadas do repositório oficial na instalação (veja abaixo) |
 
 ## Bom saber
 
@@ -97,11 +106,23 @@ a skill. Para chamar uma específica, digite `/` e o nome, por exemplo
 - **HyperFrames:** antes do primeiro comando, as skills pedem para mandar uma
   nota de uso para a HeyGen. Dá para dizer não. A `reverse-any-video` só
   funciona no plano Pro.
-- **Este repositório** guarda só o instalador, a lista de fontes e a
-  `principios-de-movimento`. Cada skill de terceiro segue a licença do autor,
-  que vem junto na pasta dela quando existe.
-- **De onde vem cada skill:** está em [`fontes.txt`](fontes.txt). Para pôr ou
-  tirar uma skill do pacote, edite esse arquivo.
+- **Licenças:** cada skill hospedada traz na própria pasta o arquivo de
+  licença do autor (MIT ou Apache 2.0) e segue essa licença. As cópias são
+  idênticas às originais; [`versoes.txt`](versoes.txt) diz de qual versão
+  (commit) do autor cada uma saiu.
+- **De onde vem cada skill:** está em [`fontes.txt`](fontes.txt).
+
+## Manutenção
+
+Para trazer as cópias hospedadas para a versão mais nova dos autores:
+
+```bash
+python3 manutencao/atualizar_copias.py
+```
+
+O script baixa só o que mudou, apaga o que o autor tirou e atualiza o
+`versoes.txt`. Depois é só fazer commit e push. Para pôr ou tirar uma skill do
+pacote, edite o `fontes.txt` e rode o script.
 
 ## Dicas de quem usa
 

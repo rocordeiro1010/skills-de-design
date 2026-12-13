@@ -1,0 +1,23 @@
+# De onde saiu cada cópia hospedada: skill | repositório | commit | data do commit
+# Gerado por manutencao/atualizar_copias.py
+brand | nextlevelbuilder/ui-ux-pro-max-skill | dc79809 | 2026-12-13
+brand-guidelines | arnabbagxd/Brand-building-skills | 4a0a8b5 | 2026-06-11
+brand-identity | arnabbagxd/Brand-building-skills | 4a0a8b5 | 2026-06-11
+canvas-design | anthropics/skills | c82f95b | 2026-12-04
+cut-the-curve | heygen-com/hyperframes | f008695 | 2026-12-13
+design-system | nextlevelbuilder/ui-ux-pro-max-skill | dc79809 | 2026-12-13
+frontend-slides | zarazhangrui/frontend-slides | 9906a34 | 2026-06-23
+gsap-core | greensock/gsap-skills | aed9cfd | 2026-04-21
+gsap-performance | greensock/gsap-skills | aed9cfd | 2026-04-21
+gsap-plugins | greensock/gsap-skills | aed9cfd | 2026-04-21
+gsap-timeline | greensock/gsap-skills | aed9cfd | 2026-04-21
+hyperframes | heygen-com/hyperframes | f008695 | 2026-12-13
+hyperframes-cli | heygen-com/hyperframes | f008695 | 2026-12-13
+hyperframes-registry | heygen-com/hyperframes | f008695 | 2026-12-13
+media-use | heygen-com/hyperframes | f008695 | 2026-12-13
+motion-doctrine | heygen-com/hyperframes | f008695 | 2026-12-13
+ppt-master | hugohe3/ppt-master | 0bb7e2c | 2026-12-13
+pptx | anthropics/skills | c82f95b | 2026-12-04
+reverse-any-video | heygen-com/hyperframes | f008695 | 2026-12-13
+seam-craft | heygen-com/hyperframes | f008695 | 2026-12-13
+theme-factory | anthropics/skills | c82f95b | 2026-12-04
