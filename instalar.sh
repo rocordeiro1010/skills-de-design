@@ -2,7 +2,7 @@
 # Instala as skills de design no Claude Code (pasta ~/.claude/skills).
 #
 #   ./instalar.sh              instala tudo
-#   ./instalar.sh imagem       só imagem, marca e apresentação
+#   ./instalar.sh design       só design: imagem, marca e apresentação
 #   ./instalar.sh video        só vídeo e animação
 #   ./instalar.sh lista        mostra o que vem, sem instalar nada
 #   ./instalar.sh --da-fonte   baixa direto dos autores (a versão mais nova de hoje)
@@ -23,6 +23,7 @@ for arg in "$@"; do
   case "$arg" in
     --da-fonte|da-fonte) DA_FONTE=1 ;;
     vídeo) GRUPO=video ;;
+    imagem) GRUPO=design ;;   # nome antigo do grupo
     *) GRUPO="$arg" ;;
   esac
 done
@@ -37,7 +38,7 @@ selecionadas() {
 }
 
 case "$GRUPO" in
-  tudo|imagem|video) ;;
+  tudo|design|video) ;;
   lista)
     selecionadas | awk -F'|' '{
       if ($2 == "local") onde = "feita aqui"
@@ -50,7 +51,7 @@ case "$GRUPO" in
     sed -n '2,13p' "$0" | sed 's/^# \{0,1\}//'
     exit 0 ;;
   *)
-    echo "Não conheço \"$GRUPO\". Use: tudo, imagem, video, lista ou --da-fonte." >&2
+    echo "Não conheço \"$GRUPO\". Use: tudo, design, video, lista ou --da-fonte." >&2
     exit 1 ;;
 esac
 
@@ -158,7 +159,7 @@ fi
 
 # Programas que as skills usam e que não estão nesta máquina
 faltando=""
-if [ "$GRUPO" != "imagem" ]; then
+if [ "$GRUPO" != "design" ]; then
   if ! command -v node >/dev/null 2>&1; then
     faltando="$faltando\n  • Node.js 22 ou mais novo (vídeo): nodejs.org"
   else

@@ -35,7 +35,7 @@ Depois, feche e abra o Claude Code.
 Outras opções:
 
 ```bash
-./instalar.sh imagem      # só imagem, marca e apresentação
+./instalar.sh design      # só design: imagem, marca e apresentação
 ./instalar.sh video       # só vídeo e animação
 ./instalar.sh lista       # mostra o que vem, sem instalar nada
 ./instalar.sh --da-fonte  # baixa tudo direto dos autores, na versão mais nova de hoje
@@ -68,7 +68,7 @@ a skill. Para chamar uma específica, digite `/` e o nome, por exemplo
 
 ## O que vem
 
-### Imagem, marca e apresentação
+### Design: imagem, marca e apresentação
 
 | Skill | Para quê | Autor | Licença |
 |---|---|---|---|

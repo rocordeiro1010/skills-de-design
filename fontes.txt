@@ -7,16 +7,16 @@
 # Para tirar uma skill, apague a linha. Para pôr outra, acrescente uma linha e rode
 # python3 manutencao/atualizar_copias.py
 
-# ── Imagem, marca e apresentação ─────────────────────────────────────
-imagem | anthropics/skills                    | skills/canvas-design           | canvas-design           | aqui
-imagem | anthropics/skills                    | skills/theme-factory           | theme-factory           | aqui
-imagem | anthropics/skills                    | skills/pptx                    | pptx                    | aqui
-imagem | hugohe3/ppt-master                   | skills/ppt-master              | ppt-master              | aqui
-imagem | zarazhangrui/frontend-slides         | .                              | frontend-slides         | aqui
-imagem | nextlevelbuilder/ui-ux-pro-max-skill | .claude/skills/brand           | brand                   | aqui
-imagem | nextlevelbuilder/ui-ux-pro-max-skill | .claude/skills/design-system   | design-system           | aqui
-imagem | arnabbagxd/Brand-building-skills     | skills/brand-identity          | brand-identity          | aqui
-imagem | arnabbagxd/Brand-building-skills     | skills/brand-guidelines        | brand-guidelines        | aqui
+# ── Design: imagem, marca e apresentação ─────────────────────────────
+design | anthropics/skills                    | skills/canvas-design           | canvas-design           | aqui
+design | anthropics/skills                    | skills/theme-factory           | theme-factory           | aqui
+design | anthropics/skills                    | skills/pptx                    | pptx                    | aqui
+design | hugohe3/ppt-master                   | skills/ppt-master              | ppt-master              | aqui
+design | zarazhangrui/frontend-slides         | .                              | frontend-slides         | aqui
+design | nextlevelbuilder/ui-ux-pro-max-skill | .claude/skills/brand           | brand                   | aqui
+design | nextlevelbuilder/ui-ux-pro-max-skill | .claude/skills/design-system   | design-system           | aqui
+design | arnabbagxd/Brand-building-skills     | skills/brand-identity          | brand-identity          | aqui
+design | arnabbagxd/Brand-building-skills     | skills/brand-guidelines        | brand-guidelines        | aqui
 
 # ── Vídeo e animação ─────────────────────────────────────────────────
 video  | local                                | skills/principios-de-movimento | principios-de-movimento | aqui
